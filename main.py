@@ -3,6 +3,8 @@
 Writes a short, evidence-led Bitcoin outlook to entry.txt.
 All figures are baked in as constants (researched 7 Dec 2026, ~16:00 WIB);
 the program makes no network calls and is fully deterministic.
+Revised 7 Dec 2026 ~16:10 WIB: falsifier anchored to fresh outflows,
+call shown as +7%, issuance wording corrected.
 """
 
 import os
@@ -17,12 +19,12 @@ ENTRY = (
     "December's first four sessions, after November's record $5.78B outflow; "
     "only 2 Dec (+$190.2M) broke a 10-session streak. The Fed meets 8\u20139 Dec "
     "and is expected to hike 25bp to 4.00\u20134.25% on 9 Dec, a headwind for "
-    "risk. Against that, the selloff looks exhausted: a 61% drawdown, fixed "
-    "post-halving supply, and a 10.8% snapback on heavy volume.\n"
+    "risk. Against that, the selloff looks exhausted: a 61% drawdown, capped "
+    "post-halving issuance, and a 10.8% snapback on heavy volume.\n"
     "\n"
-    "Christmas Day call: $52,000, range $44,000\u2013$58,000, 55% confidence. "
-    "Wrong if weekly ETF outflows pass $1B, or the Fed signals more hikes "
-    "than priced.\n"
+    "Christmas Day call: $52,000 (+7%), range $44,000\u2013$58,000, 55% confidence. "
+    "Wrong if another $1B+ leaves US ETFs this week, or the Fed signals more "
+    "hikes than priced.\n"
 )
 
 
